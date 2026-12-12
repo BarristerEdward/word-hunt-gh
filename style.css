@@ -644,3 +644,239 @@ a:focus-visible {
   }
 }
 
+/* ================================
+   WORD HUNT GH — GAMEPLAY SCREEN
+================================ */
+
+.game-screen {
+    width: 100%;
+    min-height: 100vh;
+    padding: 24px 20px 110px;
+    background: var(--background, #f7f8fc);
+    animation: gameEnter 0.35s ease;
+}
+
+@keyframes gameEnter {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.game-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.back-button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #e8eaf1;
+    border-radius: 14px;
+    background: white;
+    color: #20243a;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.game-header h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.game-coins {
+    padding: 10px 14px;
+    border-radius: 30px;
+    background: #fff4d8;
+    color: #9a6811;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.game-intro {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.game-tag {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: #eeeaff;
+    color: #6558e8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.game-intro h2 {
+    margin: 13px 0 6px;
+    color: #20243a;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.game-intro p {
+    margin: 0;
+    color: #85899c;
+    font-size: 13px;
+}
+
+.game-score-card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 17px;
+    margin-bottom: 22px;
+    background: white;
+    border: 1px solid #eceef5;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(31, 36, 64, 0.04);
+}
+
+.game-score-card div {
+    text-align: center;
+}
+
+.game-score-card strong {
+    display: block;
+    color: #20243a;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.game-score-card span {
+    color: #9296a7;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.word-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+    margin: 20px 0 24px;
+}
+
+.word-chip {
+    padding: 10px 14px;
+    border: 1px solid #e6e8f0;
+    border-radius: 30px;
+    background: white;
+    color: #33384e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.2s ease;
+}
+
+.word-chip.found {
+    border-color: #c9f0dc;
+    background: #e9fff2;
+    color: #16834d;
+    text-decoration: line-through;
+}
+
+.letter-board {
+    display: grid;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 5px;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid #e8eaf2;
+    border-radius: 20px;
+    background: #e9ebf3;
+    box-shadow: 0 12px 30px rgba(31, 36, 64, 0.08);
+    touch-action: none;
+    user-select: none;
+}
+
+.letter-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1;
+    min-width: 0;
+    border-radius: 8px;
+    background: white;
+    color: #252941;
+    font-size: clamp(12px, 3.5vw, 18px);
+    font-weight: 900;
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+}
+
+.letter-cell.selected {
+    background: #6558e8;
+    color: white;
+    transform: scale(0.96);
+}
+
+.letter-cell.found-cell {
+    background: #d9f8e7;
+    color: #16834d;
+}
+
+.game-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.hint-button,
+.shuffle-button {
+    flex: 1;
+    min-height: 49px;
+    border: none;
+    border-radius: 14px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.hint-button {
+    background: #6558e8;
+    color: white;
+    box-shadow: 0 7px 16px rgba(101, 88, 232, 0.2);
+}
+
+.shuffle-button {
+    background: white;
+    color: #33384e;
+    border: 1px solid #e6e8f0;
+}
+
+.hint-button:active,
+.shuffle-button:active,
+.back-button:active {
+    transform: scale(0.97);
+}
+
+.game-instruction {
+    margin-top: 20px;
+    color: #9296a7;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 380px) {
+    .game-screen {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .letter-board {
+        gap: 3px;
+        padding: 7px;
+    }
+
+    .letter-cell {
+        border-radius: 6px;
+    }
+}
