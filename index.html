@@ -1,1 +1,216 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#101323">
+  <meta name="description" content="Word Hunt GH — Discover words, conquer challenges and explore Ghana through puzzles.">
+
+  <title>Word Hunt GH | Play. Discover. Win.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <!-- TOP NAVIGATION -->
+    <header class="topbar">
+      <a href="#" class="brand" aria-label="Word Hunt GH home">
+        <span class="brand-mark">W<span>.</span></span>
+        <span class="brand-name">WORD HUNT <b>GH</b></span>
+      </a>
+
+      <div class="topbar-actions">
+        <div class="currency-pill">
+          <span class="coin-icon">✦</span>
+          <span id="coins">100</span>
+          <span class="currency-plus">+</span>
+        </div>
+
+        <button class="profile-button" aria-label="Player profile">
+          <span>G</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN HOME SCREEN -->
+    <main class="home-screen">
+
+      <!-- HERO -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <span class="section-eyebrow">
+            <span class="live-dot"></span>
+            YOUR NEXT CHALLENGE STARTS HERE
+          </span>
+
+          <h1>
+            Every letter<br>
+            has a <span>story.</span>
+          </h1>
+
+          <p>
+            Find hidden words, challenge your mind
+            and discover the world of Ghana.
+          </p>
+        </div>
+
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="floating-letter letter-one">W</span>
+          <span class="floating-letter letter-two">G</span>
+          <span class="floating-letter letter-three">H</span>
+          <span class="floating-letter letter-four">A</span>
+          <div class="hero-orbit"></div>
+        </div>
+      </section>
+
+      <!-- PLAYER PROGRESS -->
+      <section class="player-progress">
+        <div class="progress-heading">
+          <div>
+            <span class="muted-label">YOUR PROGRESS</span>
+            <h2>Level <span id="level">01</span></h2>
+          </div>
+
+          <div class="progress-stat">
+            <span id="progressText">0 / 5 WORDS</span>
+            <span class="progress-star">✦</span>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="progress-bottom">
+          <span>BEGINNER EXPLORER</span>
+          <span>NEXT LEVEL</span>
+        </div>
+      </section>
+
+      <!-- DAILY CHALLENGE -->
+      <section class="daily-challenge">
+        <div class="daily-content">
+          <div class="daily-topline">
+            <span class="daily-badge">✦ DAILY SPECIAL</span>
+            <span class="daily-date" id="dailyDate">TODAY</span>
+          </div>
+
+          <h2>A fresh challenge.<br>A sharper mind.</h2>
+
+          <p>New words to discover every day.</p>
+
+          <button class="daily-button" id="dailyButton">
+            TAKE THE CHALLENGE <span>↗</span>
+          </button>
+        </div>
+
+        <div class="daily-art" aria-hidden="true">
+          <div class="daily-letter">A</div>
+          <span class="daily-spark spark-one">✦</span>
+          <span class="daily-spark spark-two">✧</span>
+          <span class="daily-spark spark-three">✦</span>
+        </div>
+      </section>
+
+      <!-- MAIN PLAY ACTION -->
+      <section class="play-section">
+        <div class="play-heading">
+          <div>
+            <span class="muted-label">READY WHEN YOU ARE</span>
+            <h2>Let's play.</h2>
+          </div>
+
+          <span class="play-level">LEVEL 01</span>
+        </div>
+
+        <button class="play-button" id="playButton">
+          <span class="play-button-icon">▶</span>
+
+          <span class="play-button-text">
+            <strong>START PLAYING</strong>
+            <small>Find words. Earn rewards.</small>
+          </span>
+
+          <span class="play-arrow">→</span>
+        </button>
+      </section>
+
+      <!-- GAME CATEGORIES -->
+      <section class="categories-section">
+        <div class="section-heading">
+          <div>
+            <span class="muted-label">EXPLORE AND DISCOVER</span>
+            <h2>Word worlds</h2>
+          </div>
+
+          <span class="coming-label">COMING SOON</span>
+        </div>
+
+        <div class="category-list">
+          <article class="category-card">
+            <div class="category-icon">🇬🇭</div>
+            <div>
+              <h3>Discover Ghana</h3>
+              <p>Places, culture and people</p>
+            </div>
+            <span class="category-arrow">→</span>
+          </article>
+
+          <article class="category-card">
+            <div class="category-icon">⚽</div>
+            <div>
+              <h3>Football Fever</h3>
+              <p>Clubs, players and legends</p>
+            </div>
+            <span class="category-arrow">→</span>
+          </article>
+
+          <article class="category-card">
+            <div class="category-icon">🧠</div>
+            <div>
+              <h3>Brain Power</h3>
+              <p>Challenge your vocabulary</p>
+            </div>
+            <span class="category-arrow">→</span>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="home">
+        <span>⌂</span>
+        <small>Home</small>
+      </button>
+
+      <button class="nav-item" data-tab="levels">
+        <span>▦</span>
+        <small>Levels</small>
+      </button>
+
+      <button class="nav-item" data-tab="rewards">
+        <span>✧</span>
+        <small>Rewards</small>
+      </button>
+
+      <button class="nav-item" data-tab="profile">
+        <span>◎</span>
+        <small>Profile</small>
+      </button>
+    </nav>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
+
